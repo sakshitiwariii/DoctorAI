@@ -1,0 +1,21 @@
+2026-03-28 14:02:44,928 - app - INFO - Firebase initialized successfully.
+Traceback (most recent call last):
+  File "C:\Users\aj418\Desktop\project-summary-hub-main\backend\debug_backend.py", line 166, in <module>
+    asyncio.run(run_tests())
+    ~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\aj418\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 195, in run
+    return runner.run(main)
+           ~~~~~~~~~~^^^^^^
+  File "C:\Users\aj418\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\aj418\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 725, in run_until_complete
+    return future.result()
+           ~~~~~~~~~~~~~^^
+  File "C:\Users\aj418\Desktop\project-summary-hub-main\backend\debug_backend.py", line 26, in run_tests
+    print("\U0001f680 ========== STARTING COMPREHENSIVE BACKEND TESTS ========== \U0001f680\n")
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\aj418\AppData\Local\Programs\Python\Python313\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\U0001f680' in position 0: character maps to <undefined>

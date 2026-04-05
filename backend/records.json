@@ -1,0 +1,220 @@
+[
+  {
+    "record_id": "6b063a95-f173-4ced-82c6-fb3e5e43d6f1",
+    "user_id": "2e64e95e-21cc-4193-b019-cad48bf823a0",
+    "doctor_id": "2e64e95e-21cc-4193-b019-cad48bf823a0",
+    "audio_url": "https://qyqyubckidmkyqsgqnmp.supabase.co/storage/v1/object/public/audio/audio/6b063a95-f173-4ced-82c6-fb3e5e43d6f1.webm",
+    "status": "completed",
+    "transcript": "Speaker A: I am Dr. Smith and the person is sitting in front of me is the patient Abino. And he is suffering from the mild fever and headache from the last two days. Along with it he is suffering from the diarrhea. Hence I have recommended the medication of the two Doro tablets after the meal for the next two days, an auto tablet for the diarrhea treatment till he get relief and only once a tablet a day. Apart from that, I have asked him to revisit the clinic after two days of the treatment.\n",
+    "patient_name": "Abino",
+    "diagnosis": "[]",
+    "prescription": null,
+    "follow_up": null,
+    "created_at": "2026-04-04T18:56:01.089852+00:00",
+    "updated_at": "2026-04-04T18:56:18.222092+00:00",
+    "patient_summary": "Abino is experiencing mild fever, headache, and diarrhea for the past two days.",
+    "clinical_summary": "Patient Abino presents with a two-day history of mild fever, headache, and diarrhea. Treatment includes Doro tablets twice daily after meals for two days, and an Auto tablet once daily for diarrhea until symptoms resolve. A follow-up visit is scheduled in two days.",
+    "technical_summary": "Patient Abino, presenting with a 2-day history of mild fever, headache, and diarrhea. Prescribed Doro tablets (2 tablets BID post-prandial for 2 days) and Auto tablets (1 tablet QD for diarrhea PRN). Follow-up appointment scheduled in 2 days.",
+    "symptoms": [
+      "mild fever",
+      "headache",
+      "diarrhea"
+    ],
+    "medications": [
+      "Doro tablets",
+      "Auto tablet"
+    ],
+    "advice": [
+      "take Doro tablets after meal for the next two days",
+      "take Auto tablet for diarrhea treatment till he get relief and only once a tablet a day",
+      "revisit the clinic after two days of the treatment"
+    ],
+    "authorization_status": "unauthorized",
+    "verification_status": "pending",
+    "verified_by": null,
+    "verified_at": null
+  },
+  {
+    "record_id": "7d965792-40b6-41fc-9c33-c29a07f7f297",
+    "user_id": "2e64e95e-21cc-4193-b019-cad48bf823a0",
+    "doctor_id": "2e64e95e-21cc-4193-b019-cad48bf823a0",
+    "audio_url": "https://qyqyubckidmkyqsgqnmp.supabase.co/storage/v1/object/public/audio/audio/7d965792-40b6-41fc-9c33-c29a07f7f297.webm",
+    "status": "completed",
+    "transcript": "Speaker A: Here. The patient sitting in front of me is Vina is suffering from the cold, fever and diarrhea from the last two days. And I have recommended 658 milligrams for the headache, pneumonic fever. And I have recommended the O2 tablet for the diarrhea as well. And I have asked him to revisit the clinic after two days.\n",
+    "patient_name": "Vina",
+    "diagnosis": "[]",
+    "prescription": null,
+    "follow_up": null,
+    "created_at": "2026-04-04T18:45:11.89071+00:00",
+    "updated_at": "2026-04-04T18:45:26.106178+00:00",
+    "patient_summary": "Vina is suffering from cold, fever, and diarrhea for the last two days.",
+    "clinical_summary": "Patient presents with cold, fever, and diarrhea for two days. Prescribed 658 mg for headache and O2 tablet for diarrhea. Follow-up visit recommended in two days.",
+    "technical_summary": "Patient presents with a 2-day history of coryza, pyrexia, and diarrhea. Management includes 658 mg for cephalalgia and O2 for diarrhea. Re-evaluation scheduled in 2 days.",
+    "symptoms": [
+      "cold",
+      "fever",
+      "diarrhea",
+      "headache"
+    ],
+    "medications": [
+      "658 milligrams",
+      "O2 tablet"
+    ],
+    "advice": [
+      "revisit the clinic after two days"
+    ],
+    "authorization_status": "unauthorized",
+    "verification_status": "pending",
+    "verified_by": null,
+    "verified_at": null
+  },
+  {
+    "record_id": "5b39a2f0-b922-4caa-be2a-a34fffd71db0",
+    "user_id": "2e64e95e-21cc-4193-b019-cad48bf823a0",
+    "doctor_id": "2e64e95e-21cc-4193-b019-cad48bf823a0",
+    "audio_url": "https://qyqyubckidmkyqsgqnmp.supabase.co/storage/v1/object/public/audio/audio/5b39a2f0-b922-4caa-be2a-a34fffd71db0.webm",
+    "status": "completed",
+    "transcript": "Speaker A: Patient is sitting in front of me, Mr. Ravina. And he is suffering from cold, fever and diarrhea from the last two days hence. I recommended him to take the two tablets of the paracetamol after the meal for the next two days. Along with it, I have prescribed him the two medicines of the O2 tablet for the diarrhea. And ask him to sit to the clinic again after the two days and we will see if we have to continue the treatment or not.\n",
+    "patient_name": "Mr. Ravina",
+    "diagnosis": "[]",
+    "prescription": null,
+    "follow_up": null,
+    "created_at": "2026-04-04T18:43:04.791615+00:00",
+    "updated_at": "2026-04-04T18:43:18.921772+00:00",
+    "patient_summary": "Mr. Ravina has been experiencing cold, fever, and diarrhea for the past two days.",
+    "clinical_summary": "Patient presents with a two-day history of cold, fever, and diarrhea. Prescribed paracetamol and O2 tablets. Follow-up appointment scheduled in two days to assess treatment efficacy and determine further management.",
+    "technical_summary": "Patient presented with acute onset of cold, fever, and diarrhea (2-day duration). Treatment initiated with paracetamol (2 tablets post-meal for 2 days) and O2 tablets (2 tablets for diarrhea). Follow-up scheduled in 2 days for re-evaluation.",
+    "symptoms": [
+      "cold",
+      "fever",
+      "diarrhea"
+    ],
+    "medications": [
+      "paracetamol",
+      "O2 tablet"
+    ],
+    "advice": [
+      "Take two tablets of paracetamol after the meal for the next two days.",
+      "Take two medicines of the O2 tablet for the diarrhea.",
+      "Return to the clinic after two days for a follow-up."
+    ],
+    "authorization_status": "unauthorized",
+    "verification_status": "pending",
+    "verified_by": null,
+    "verified_at": null
+  },
+  {
+    "record_id": "94f10ab3-f962-4d69-9a27-8c5ffb9d4c84",
+    "user_id": "2e64e95e-21cc-4193-b019-cad48bf823a0",
+    "doctor_id": "2e64e95e-21cc-4193-b019-cad48bf823a0",
+    "audio_url": "https://qyqyubckidmkyqsgqnmp.supabase.co/storage/v1/object/public/audio/audio/94f10ab3-f962-4d69-9a27-8c5ffb9d4c84.webm",
+    "status": "completed",
+    "transcript": "Speaker A: And the patient sitting in front of me is the vino. And he's suffering from mild fever headache from the last two days. Along with this, he is suffering from the diarrhea from today onwards. And I have prescribed him two medicines. Which is paracetamols after the meal for the next two days and the auto tablet till he gets relief from the diarrhea. And I recommend him to revisit the clinic after the two days of the treatment. And we will look into it after that.\n",
+    "patient_name": "Vino",
+    "diagnosis": "[]",
+    "prescription": null,
+    "follow_up": null,
+    "created_at": "2026-04-04T18:38:25.43255+00:00",
+    "updated_at": "2026-04-04T18:38:39.975148+00:00",
+    "patient_summary": "Vino is presenting with mild fever and headache for the past two days, and diarrhea starting today.",
+    "clinical_summary": "Patient presents with a two-day history of mild fever and headache, with new onset diarrhea today. Prescribed paracetamol and an anti-diarrheal tablet. Follow-up recommended in two days.",
+    "technical_summary": "Patient presents with 2-day h/o mild fever and headache, with new onset diarrhea today. Rx: Paracetamol post-meal for 2 days, and anti-diarrheal tablet PRN. F/U in 2 days.",
+    "symptoms": [
+      "mild fever",
+      "headache",
+      "diarrhea"
+    ],
+    "medications": [
+      "paracetamol",
+      "auto tablet"
+    ],
+    "advice": [
+      "revisit the clinic after two days of treatment"
+    ],
+    "authorization_status": "unauthorized",
+    "verification_status": "pending",
+    "verified_by": null,
+    "verified_at": null
+  },
+  {
+    "record_id": "e0a9e708-bf34-48c6-826f-8425f34eb64e",
+    "user_id": "2e64e95e-21cc-4193-b019-cad48bf823a0",
+    "doctor_id": "2e64e95e-21cc-4193-b019-cad48bf823a0",
+    "audio_url": "https://qyqyubckidmkyqsgqnmp.supabase.co/storage/v1/object/public/audio/audio/e0a9e708-bf34-48c6-826f-8425f34eb64e.webm",
+    "status": "completed",
+    "transcript": "Speaker A: Okay, so My name is Dr. Smith and right in front of me is Bino. And he is suffering from the mild fever and the headache from the last two days. Apart from that, he has also mentioned about chronic diarrhea he's been suffering from last two years. And for that I have recommended him paracetamol for the headache and the O2 tablet for the diarrhea treatment. And ask him to revisit clinic after the two days of the treatment. And we will then look into the part where we can prescribe him some heavy medication, although the heavy medication is not recommended at this stage. Okay.\n",
+    "patient_name": "Bino",
+    "diagnosis": "[]",
+    "prescription": null,
+    "follow_up": null,
+    "created_at": "2026-04-04T18:32:11.180296+00:00",
+    "updated_at": "2026-04-04T18:32:23.725902+00:00",
+    "patient_summary": "Bino is suffering from a mild fever and headache for the last two days, and chronic diarrhea for the last two years.",
+    "clinical_summary": "Patient presents with mild fever and headache of two days duration, and chronic diarrhea of two years duration. Prescribed paracetamol for headache and O2 tablet for diarrhea. Patient advised to revisit after two days for follow-up and potential further medication if needed.",
+    "technical_summary": "Patient presents with acute onset mild pyrexia and cephalgia (2 days) and chronic diarrhea (2 years). Treatment initiated with paracetamol for cephalgia and O2 for diarrhea. Follow-up scheduled in 2 days for reassessment and consideration of escalated pharmacotherapy if indicated.",
+    "symptoms": [
+      "mild fever",
+      "headache",
+      "chronic diarrhea"
+    ],
+    "medications": [
+      "paracetamol",
+      "O2 tablet"
+    ],
+    "advice": [
+      "revisit clinic after two days of treatment"
+    ],
+    "authorization_status": "unauthorized",
+    "verification_status": "pending",
+    "verified_by": null,
+    "verified_at": null
+  },
+  {
+    "record_id": "29e20fb3-265e-4ff5-ba2c-66251edf22c0",
+    "user_id": "2e64e95e-21cc-4193-b019-cad48bf823a0",
+    "doctor_id": "2e64e95e-21cc-4193-b019-cad48bf823a0",
+    "audio_url": "https://qyqyubckidmkyqsgqnmp.supabase.co/storage/v1/object/public/audio/audio/29e20fb3-265e-4ff5-ba2c-66251edf22c0.webm",
+    "status": "failed",
+    "transcript": "Speaker A: Okay, So I am Dr. Smith, the General physician, the patient sitting right in front of me. And he is suffering from cold, fever and diarrhea from the last two days. And typically I have prescribed him two medicine, which is paracetamol for the headache and for the diarrhea. It is photo tablet and hence what I have recommended to meet me again after two days. And the condition is comparatively recovering from what was two days back. It is recovering and therefore we are not going for any severe or the heavy dose of the medication for him, okay?\n",
+    "patient_name": null,
+    "diagnosis": "[]",
+    "prescription": null,
+    "follow_up": null,
+    "created_at": "2026-04-04T18:24:20.816199+00:00",
+    "updated_at": "2026-04-04T18:24:20.816199+00:00",
+    "patient_summary": null,
+    "clinical_summary": null,
+    "technical_summary": null,
+    "symptoms": [],
+    "medications": [],
+    "advice": [],
+    "authorization_status": "unauthorized",
+    "verification_status": "pending",
+    "verified_by": null,
+    "verified_at": null
+  },
+  {
+    "record_id": "f53751fb-6173-4ad3-9750-3ff70f6388cc",
+    "user_id": "2e64e95e-21cc-4193-b019-cad48bf823a0",
+    "doctor_id": "2e64e95e-21cc-4193-b019-cad48bf823a0",
+    "audio_url": "https://qyqyubckidmkyqsgqnmp.supabase.co/storage/v1/object/public/audio/audio/f53751fb-6173-4ad3-9750-3ff70f6388cc.webm",
+    "status": "failed",
+    "transcript": null,
+    "patient_name": null,
+    "diagnosis": "[]",
+    "prescription": null,
+    "follow_up": null,
+    "created_at": "2026-04-04T18:14:10.066798+00:00",
+    "updated_at": "2026-04-04T18:14:10.066798+00:00",
+    "patient_summary": null,
+    "clinical_summary": null,
+    "technical_summary": null,
+    "symptoms": [],
+    "medications": [],
+    "advice": [],
+    "authorization_status": "unauthorized",
+    "verification_status": "pending",
+    "verified_by": null,
+    "verified_at": null
+  }
+]

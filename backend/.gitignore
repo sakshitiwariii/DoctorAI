@@ -1,0 +1,5 @@
+config/firebase_credentials.json
+.env
+node_modules/
+.env.example
+.env.local
